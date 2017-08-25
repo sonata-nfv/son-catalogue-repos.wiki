@@ -1,19 +1,23 @@
+tbd
+
+# Features
+
 This page lists all the features the SONATA's Catalogue supports. It is a dynamic page that has just started to be filled.
 
-# Packages
+## Packages
 
 * [[Package on-boarding|Package on-boarding feature]]
 * [[Package updating|Package updating feature]]
 * [[Package downloading|Package downloading feature]]
 * [[Package descriptor downloading|Package descriptor downloading feature]]
 
-# Services
+## Services
 
 * [[Service descriptor downloading|Service descriptor downloading feature]]
 * [[Service instantiation|Service instantiation feature]]
 * [[Service instance monitoring|Service instance monitoring feature]]
 
-# Functions
+## Functions
 
 * [[Function descriptor downloading|Function descriptor downloading feature]]
 * [[Function instantiation|Function instantiation feature]]: this is new, and needed for Pilot #3 (SP-to-SP)
