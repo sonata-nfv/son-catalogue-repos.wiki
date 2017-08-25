@@ -8,10 +8,10 @@ This SONATA Service Platform module holds the API implementation for the Service
 
 ### Catalogue
 The Catalogue documentation includes the next sections:
-1.Introduction []
-2.Architecture []
-3.Usage []
-4.Build and Installation []
+1. Introduction []
+1. Architecture []
+1. Usage []
+1. Build and Installation []
 
 ### Repositories
 The Repositories documentation can be found here: []
