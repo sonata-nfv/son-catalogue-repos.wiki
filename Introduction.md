@@ -1,8 +1,8 @@
-tbd
+The Catalogue and Repositories are two Service Platform actors that share their implementation in a single component (son-catalogue-repos) inside the Service Platform architecture, which mainly includes RESTful APIs and the databases.
 
 # Features
 
-This page lists all the features the SONATA's Catalogue supports. It is a dynamic page that has just started to be filled.
+The following list enumerates all the features the SONATA's Catalogue and the Repositories supports. It is a dynamic page that is being regularly updated to complete its set of features.
 
 ## Packages
 
