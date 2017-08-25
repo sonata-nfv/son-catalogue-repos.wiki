@@ -18,5 +18,5 @@ The Catalogue documentation includes the next sections:
 The Repositories documentation can be found here: []
 
 ### Integration tests
-Catalogue integration test: []
-Repositories integration test: []
+* Catalogue integration test: []
+* Repositories integration test: []
