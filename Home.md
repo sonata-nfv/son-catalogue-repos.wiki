@@ -1,4 +1,4 @@
-# SONATA Catalogue and Repositories documentation
+# SONATA Catalogue and Repositories
 Welcome to the son-catalogue-repos wiki!
 
 This wiki contains the documentation for the SONATA 's Service Platform Catalogue and Repositories.
