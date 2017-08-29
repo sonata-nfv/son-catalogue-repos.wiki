@@ -8,15 +8,15 @@ This SONATA Service Platform module holds the API implementation for the Service
 ## Documentation
 
 ### Catalogue and Repositories
-The Catalogue and Repositories common documentation includes the next sections:
+The component documentation shares common sections about Catalogue and Repositories features, architecture and the build and installation. This documentation can be found in the next sections:
 1. [Introduction]()
 1. [Architecture]()
 1. [Build and Installation]()
 
 ### Catalogue
-The Catalogue documentation includes the next sections:
+The documentation for Catalogue part of the component contains the instructions of usage for the Catalogue APIs:
 1. [Usage]()
 
 ### Repositories
-The Repositories documentation includes the next sections:
+The documentation for Repositories part of the component contains the instructions of usage for the Repositories APIs:
 1. [Usage]()
