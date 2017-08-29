@@ -1,1 +1,34 @@
-tbd
+### Installation requirements:
+It is recommended to use Ubuntu 14.04.4 LTS (Trusty Tahr).
+
+This code has been run on Ruby 2.1.
+
+A connection to a MongoDB is required, this code has been run using MongoDB version 3.2.1.
+
+Root folder provides a script "installation_mongodb.sh" to install and set up a local MongoDB, or you can use mongoexpress to manage the remote mongo databases.
+
+### Dependencies:
+Ruby gems used (for more details see Gemfile):
+* [Sinatra](http://www.sinatrarb.com/) - Ruby framework
+* [puma](http://puma.io/) - Web server
+* [json](https://github.com/flori/json) - JSON specification
+* [sinatra-contrib](https://github.com/sinatra/sinatra-contrib) - Sinatra extensions
+* [rake](http://rake.rubyforge.org/) - Ruby build program with capabilities similar to make
+* [JSON-schema](https://github.com/ruby-json-schema/json-schema) - JSON schema validator
+* [jwt](https://github.com/jwt/ruby-jwt) - Json Web Token lib
+* [curb](https://github.com/taf2/curb) - HTTP and REST client
+* [Yard](https://github.com/lsegal/yard) - Documentation generator tool
+* [mongoid-grid_fs](https://github.com/mongoid/mongoid-grid_fs) - Implementation of the MongoDB GridFS specification
+
+### Installation
+
+After cloning the source code from the repository, you can run Catalogue-Repositories with the next command:
+
+```sh
+bundle install
+```
+Which will install all the gems needed to run, or if you have docker and docker-compose installed, you can run
+
+```sh
+docker-compose up
+```
