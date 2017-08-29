@@ -33,3 +33,15 @@ The Service Platform (SP) Catalogue includes the following features:
 * **Update**: The SP Catalogue allows updating PDs, NSDs, VNFDs, and son-packages via the REST API. 
 * **Status**: The SP Catalogue allows checking or setting the status of a PD, NSD, VNFD, and son-packages via the REST API. The status reflects either the descriptor is active or inactive for service instantiation. 
 * **Delete**: The REST API of SP Catalogue allows deleting packages using dependencies algorithm to detect packages and descriptors that might present dependencies to other packages. It is not possible to delete particular PD, NSD, VNFD, and through the SP Gatekeeper API, however the Catalogue includes ways to delete single descriptors as maintenance methods.
+
+NS Instance Repository[edit]
+
+In the SONATA Service Platform the Network Service Instances Repository stores data from the Network Services Instances which are running in the Platform. The Network Service Record will be stored with a unique universal identifier UUID, together with all the fields resulting from the instantiation process. 
+
+Features[edit]
+
+The features of this Network Service Repository are the following: 
+* **Create an NS Record**: The NS Instance Repository is responsible for storing Network Service Records, after a request from the SLM, to be retrive later.
+* **Retrive an NS Record**: The stored NSR is retrieved from the NS Instance Repository.
+* **Update an NS Record**: The Service Lifecycle Management can update the Network Service Record stored in the NS Instance Repository.
+* **Delete an NS Record**: The Service Lifecycle Management can delete the Network Service Record stored in the NS Instance Repository.
