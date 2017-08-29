@@ -26,3 +26,10 @@ The following list enumerates all the features the SONATA's Catalogue and the Re
 * [[Function descriptor downloading|Function descriptor downloading feature]]
 * [[Function instantiation|Function instantiation feature]]: this is new, and needed for Pilot #3 (SP-to-SP)
 * [[Function instance monitoring|Function instance monitoring feature]]
+
+The Service Platform (SP) Catalogue includes the following features: 
+* Storage: The SP Catalogue are responsible for storing the PDs, NSDs, VNFDs, and son-packages (binary packages) in the database. The descriptors are required by other SONATA components for development, selection, and instantiation of network services.
+* Retrieval: The SP Catalogue enables the retrieval of stored PDs, NSDs, VNFDs, and son-packages via a REST API. It allows both a single or bulk retrieval of descriptors.
+* Update: The SP Catalogue allows updating PDs, NSDs, VNFDs, and son-packages via the REST API. 
+* Status: The SP Catalogue allows checking or setting the status of a PD, NSD, VNFD, and son-packages via the REST API. The status reflects either the descriptor is active or inactive for service instantiation. 
+* Delete: The REST API of SP Catalogue allows deleting packages using dependencies algorithm to detect packages and descriptors that might present dependencies to other packages. It is not possible to delete particular PD, NSD, VNFD, and through the SP Gatekeeper API, however the Catalogue includes ways to delete single descriptors as maintenance methods.
