@@ -1,3 +1,16 @@
+## Usage
+The following shows how to start the API server for the Catalogues-Repositories:
+
+```sh
+rake start
+```
+
+or you can use docker-compose
+
+```sh
+docker-compose up
+```
+
 The Catalogue's API allows the use of CRUD operations to send, retrieve, update and delete descriptors and sonata files.
 The available descriptors include services (NSD), functions (VNFD) and packages (PD) descriptors.
 The Catalogue also support storage for SONATA packages (son-packages), the binary files that contain the descriptors.
