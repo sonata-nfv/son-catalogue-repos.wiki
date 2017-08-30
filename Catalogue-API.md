@@ -4,30 +4,15 @@ URI | HTTP Method | Description | Response code(s)
 ------------------ | -------- | --------------------------------- | -------
 /catalogues/api/v2/network-services | GET | List all the available NSDs  | Ok (200), Not Found (404), Unsupported Media Type (415)
 /catalogues/api/v2/network-services | POST | Store a NSD in the Catalogue | Created (201), Not Found (404), Unsupported Media Type (415)
-/catalogues/api/v2/network-services | PUT | Update a NSD using the naming trio, i.e., name, vendor, & version | Ok (200), Not found (404), Unsupported Media Type (415)
-/catalogues/api/v2/network-services | DELETE | Delete a NSD using the naming trio, i.e., name, vendor, & version | Ok (200), Not found (404), Unsupported Media Type (415)
+/catalogues/api/v2/network-services? | PUT | Update a NSD using the naming trio, i.e., name, vendor, & version | Ok (200), Not found (404), Unsupported Media Type (415)
+/catalogues/api/v2/network-services? | DELETE | Delete a NSD using the naming trio, i.e., name, vendor, & version | Ok (200), Not found (404), Unsupported Media Type (415)
+/catalogues/api/v2/network-services?status=:status | GET | List all NSDs with status ''active'' or ''inactive'' | Ok (200)
+/catalogues/api/v2/network-services?version=last | GET | List only the last version for all NSDs | Ok (200)
+/catalogues/api/v2/network-services/:id | GET | List a NSD using the UUID | Ok (200), Not Found (404), Unsupported Media Type (415)
+/catalogues/api/v2/network-services/:id | PUT | Update a NSD using the UUID | Ok (200), Not Found (404), Unsupported Media Type (415)
+/catalogues/api/v2/network-services/:id | DELETE | Delete a NSD using the UUID | Ok (200), Not Found (404), Unsupported Media Type (415)
+/catalogues/api/v2/network-services/:id?status=:new_status | PUT | Set status of a NSD using the UUID | Ok (200), Not Found (404), Unsupported Media Type (415)
 
-|- 
-| /catalogues/network-services?status=:status
-| GET
-| List all NSDs with status ''active'' or ''inactive''. 
-| Ok (200)
-|- 
-| /catalogues/network-services?version=last
-| GET
-| List only the last version for all NSDs. 
-| Ok (200)
-|-
-| /catalogues/network-services/:id
-| GET, PUT, DELETE
-| List, update, or delete a NSD using the UUID.
-| Ok (200), Not Found (404), Unsupported Media Type (415)
-|-
-| /catalogues/network-services/:id?status=:new_status
-| PUT
-| Set status of a NSD using the UUID. 
-| Ok (200), Not Found (404), Unsupported Media Type (415)
-|-
 | /catalogues/vnfs
 | GET, POST
 | List all the available VNFDs or store a NSD in the SP Catalogues.
