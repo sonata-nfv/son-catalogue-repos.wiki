@@ -15,7 +15,7 @@ The available records include services records (NSR) and functions records (VNFR
 For testing the Repositories, you can use 'curl' tool to send a request to the API. It is required to set the HTTP header 'Content-type' field to 'application/json' or 'application/x-yaml' according to your desired format.
 Remember to set the IP address and port accordingly.
 
-A complete list of the API endpoints and methods can be found in the [Repositories API](tbd) section.
+A complete list of the API endpoints and methods can be found in the [Repositories API](https://github.com/sonata-nfv/son-catalogue-repos/wiki/Repositories-API) section.
 
 ### Method GET:
 
