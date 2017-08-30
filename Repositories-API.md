@@ -1,17 +1,7 @@
-API[edit]
+## NS Instance Repository REST API
 
-tab:ns-instance-repository-rest-api shows the RESTful API of the NS Instance Repository. 
-
-NS Instance Repository REST API#tab:ns-instance-repository-rest-api#p{4cm}p{1.5cm}p{6.5cm}p{2cm} 
-
-
-Uri 
-
-Method 
-
-Description 
-
-Returned code(s) 
+URI | HTTP Method | Description | Response code(s)
+------------------ | -------- | --------------------------------- | -------
 
 /records/nsr  GET  REST API Structure and Capability Discovery for /records/nsr/  Ok (200)  
 /records/nsr/ns-instances  GET  List all NSR instances in JSON format. It supports pagination with the offset (default value zero) and limit (default value ten) parameters.  Ok (200)  
