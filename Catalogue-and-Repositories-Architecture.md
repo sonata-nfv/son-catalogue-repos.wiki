@@ -27,6 +27,26 @@ The SP Catalogue is composed by different APIs that provide access to collection
 
 The SP Catalogue not only serves as the storage point for all the NSDs, VNFDS, son-packages, etc. in the SONATA SP but also enable access to these descriptors for other developers. In terms of implementation, a MongoDB acts as the main storage for each collection, i.e., NSD, VNFD, and PD maps to a separate collection within the database. Hence, the schema of each collection in a database is adaptable to the structure of the descriptor stored.
 
+```
+                         o REST API
+                         |
+                         |
++------------------------+------------------------+
+|                son-catalogue-repos              |
+|    +--------------+ +------------------------+  |
+|    | Repositories | |       Catalogue        |  | 
+|    +--------------+ +------------------------+  | 
++---------------------------------+---------------+
+                                  |
+                                  |
+    +-----------------------------+------------------------------+
+    |                     MongoDB collections                    |
+    |  +----------------------+ +------+ +--------+ +---------+  |
+    |  | son-packages (files) | |  PDs | |  NSDs  | |  VNFDs  |  |
+    |  +----------------------+ +------+ +--------+ +---------+  |
+    +-----------------------------+------------------------------+
+```
+
 A REST API, as front-end to the database, enables access for the SP Gatekeeper to retrieve or store descriptors in the SP Catalogues.
 The SP Catalogue accepts NSDs, VNFDs, PDs in both YAML and JSON format.
 
