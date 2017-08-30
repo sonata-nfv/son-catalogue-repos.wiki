@@ -35,7 +35,8 @@ The SP Catalogue not only serves as the storage point for all the NSDs, VNFDS, s
 |                son-catalogue-repos              |
 |    +--------------+ +------------------------+  |
 |    | Repositories | |       Catalogue        |  | 
-|    +--------------+ +------------------------+  | 
+|    +--------------+ +-----------o------------+  |
+|                                 |               |
 +---------------------------------+---------------+
                                   |
                                   |
@@ -44,7 +45,7 @@ The SP Catalogue not only serves as the storage point for all the NSDs, VNFDS, s
     |  +----------------------+ +------+ +--------+ +---------+  |
     |  | son-packages (files) | |  PDs | |  NSDs  | |  VNFDs  |  |
     |  +----------------------+ +------+ +--------+ +---------+  |
-    +-----------------------------+------------------------------+
+    +------------------------------------------------------------+
 ```
 
 A REST API, as front-end to the database, enables access for the SP Gatekeeper to retrieve or store descriptors in the SP Catalogues.
@@ -53,6 +54,27 @@ The SP Catalogue accepts NSDs, VNFDs, PDs in both YAML and JSON format.
 ### Repositories Internal Architecture
 
 The SP Repositories are designed to hold the information about services, functions, monitoring and resources, provided by the Infrastructure Abstraction for every instantiation. Similarly to the Catalogue, it is composed of different APIs that access to the NS Instance Repository and VNF Instance Repository.
+
+```
+                         o REST API
+                         |
+                         |
++------------------------+------------------------+
+|                son-catalogue-repos              |
+|    +--------------+ +------------------------+  |
+|    | Repositories | |       Catalogue        |  | 
+|    +-------o------+ +------------------------+  |
+|            |                                    |
++------------+------------------------------------+
+             |                     
+             |                     
+    +--------+---------------------------------------------------+
+    |                     MongoDB collections                    |
+    |  +------------------------+   +-------------------------+  |
+    |  | NS Instance Repository |   | VNF Instance Repository |  |
+    |  +------------------------+   +-------------------------+  |
+    +------------------------------------------------------------+
+```
 
 The NS Instance Repository stores data records from the Network Services Instances which are running in the Platform. It consists of a service access to the MongoDB database.
 
