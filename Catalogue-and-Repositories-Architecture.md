@@ -17,9 +17,8 @@ Some highlights of SP Catalogue and Repositories component:
                                            |
                                            |
              +-----------------------------+-----------------------------+
-
-
-
+             |                     son-catalogue-repos                   |
+             +-----------------------------+-----------------------------+
 ```
 
 ### Catalogue Internal Architecture
