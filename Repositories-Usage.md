@@ -1,4 +1,3 @@
-## Usage
 The following command shows how to start the API server for the son-catalogues-repositories:
 
 ```sh
