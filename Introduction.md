@@ -52,3 +52,11 @@ The features of this Network Service Repository are the following:
 * **Delete an NS Record**: The Service Lifecycle Management can delete the Network Service Record stored in the NS Instance Repository.
 
 ### VNF Instance Repository
+
+In the SONATA Service Platform, the VNF Instance Repository plays the role of a data container of VNF instances. These records are created to index the virtualized resources allocated to each VNF instance and include sufficient information to allow future changes to the deployed VNF through the virtualized network functions lifecycle management. 
+
+The VNF Instance Repository implements the following functionalities: 
+* **Retrieving VNF Instances**: The repository contains the list of VNF instances deployed in the service platform, information that can be retrieved, including all the data of the instance.
+* **Creating New VNF Instances**: One feature of the VNF repository is the ability to create new network function instances in the service platform.
+* **Updating VNF Instances**: Another important functionality is updating the existing instances information, especially relevant in the lifecycle management.
+* **Deleting VNF Instances**: Another use case is the deletion of VNF instances.
