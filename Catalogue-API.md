@@ -1,6 +1,7 @@
 This section describes the RESTful API of the SP Catalogue:
 
 SP Catalogue REST management API
+
 URI | HTTP Method | Description | Response code(s)
 ----------- | -------- | -------------------------- | -------
 /catalogues/api/v2/network-services | GET | List all the available NSDs  | Ok (200), Not Found (404), Unsupported Media Type (415)
