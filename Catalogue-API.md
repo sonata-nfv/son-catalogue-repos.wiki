@@ -1,14 +1,9 @@
 This section describes the RESTful API of the SP Catalogue:
 
-SP Catalogues REST management API
+SP Catalogue REST management API
+URI | HTTP Method | Description | Response code(s)
+----------- | -------- | -------------------------- | ------- 
 
-
-{| class="wikitable"
-|+ SP Catalogues REST management API#tab:spcat-rest-api#p{5cm}p{1.5cm}p{5.5cm}p{2cm} 
-! Uri
-! Method
-! Description
-! Returned code(s)
 |-
 | /catalogues/network-services
 | GET, POST
