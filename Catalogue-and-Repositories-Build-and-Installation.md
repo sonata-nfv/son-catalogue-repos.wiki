@@ -38,3 +38,7 @@ If docker and docker-compose are not an option, once the gems are installed you 
 ```sh
 rake start
 ```
+
+### Configurations
+
+TBD
