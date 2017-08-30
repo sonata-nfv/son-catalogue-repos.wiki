@@ -1,7 +1,7 @@
 This section describes the RESTful API of the SP Catalogue:
 
 URI | HTTP Method | Description | Response code(s)
------------ | -------- | -------------------------- | -------
+------------------ | -------- | --------------------------------- | -------
 /catalogues/api/v2/network-services | GET | List all the available NSDs  | Ok (200), Not Found (404), Unsupported Media Type (415)
 /catalogues/api/v2/network-services | POST | Store a NSD in the Catalogue | Created (201), Not Found (404), Unsupported Media Type (415)
 
