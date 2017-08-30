@@ -6,16 +6,14 @@ Some highlights of SP Catalogue and Repositories component:
 * Catalogue and Repositories APIs directly interacts with the SP Gatekeeper
 
 +--------------------------------------------------------------------+
+
 |                         son-catalogue-repos                        |
+
 |                                                                    |
+
 |                                                                    |
+
 +--------------------------------------------------------------------+
-
-
-
-
-
-
 
 ### Catalogue Internal Architecture
 
