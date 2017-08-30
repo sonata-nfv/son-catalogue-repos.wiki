@@ -6,7 +6,7 @@ Some highlights of SP Catalogue and Repositories component:
 * Catalogue and Repositories APIs directly interacts with the SP Gatekeeper
 ```
 +---------------------------------------------------------------------------------------+
-|                                son-catalogue-repos                                    |
+|                                  son-catalogue-repos                                  |
 |   +------------------------+ +-------------------------+ +------------------------+   |
 |   | NS Instance Repository | | VNF Instance Repository | |       Catalogue        |   |
 |   +------------------------+ +-------------------------+ +------------------------+   |
