@@ -1,11 +1,11 @@
 ## Usage
-The following shows how to start the API server for the Catalogues-Repositories:
+The following command shows how to start the API server for the son-catalogues-repositories:
 
 ```sh
 rake start
 ```
 
-or you can use docker-compose
+or you can use docker-compose to bring it up:
 
 ```sh
 docker-compose up
