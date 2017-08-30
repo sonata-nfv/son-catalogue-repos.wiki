@@ -15,6 +15,8 @@ The available records include services records (NSR) and functions records (VNFR
 For testing the Repositories, you can use 'curl' tool to send a request to the API. It is required to set the HTTP header 'Content-type' field to 'application/json' or 'application/x-yaml' according to your desired format.
 Remember to set the IP address and port accordingly.
 
+A complete list of the API endpoints and methods can be found in the [Repositories API](tbd) section.
+
 ### Method GET:
 
 To receive all instances you can use
