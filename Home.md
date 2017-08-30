@@ -15,7 +15,7 @@ The component documentation shares common sections about Catalogue and Repositor
 
 ### Catalogue
 The documentation for Catalogue part of the component contains the instructions of usage for the Catalogue APIs:
-1. [Usage]()
+* [Usage](https://github.com/sonata-nfv/son-catalogue-repos/wiki/Catalogue-Usage)
 
 ### Repositories
 The documentation for Repositories part of the component contains the instructions of usage for the Repositories APIs:
