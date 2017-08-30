@@ -22,13 +22,19 @@ Ruby gems used (for more details see Gemfile):
 
 ### Installation
 
-After cloning the source code from the repository, you can run Catalogue-Repositories with the next command:
+After cloning the source code from the repository, you can run son-catalogue-repos with the next command:
 
 ```sh
 bundle install
 ```
-Which will install all the gems needed to run, or if you have docker and docker-compose installed, you can run
+Which will install all the gems needed to run, or if you have docker and docker-compose installed, you can run:
 
 ```sh
 docker-compose up
+```
+
+If docker and docker-compose are not an option, once the gems are installed you can run the son-catalogue-repos using:
+
+```sh
+rake start
 ```
