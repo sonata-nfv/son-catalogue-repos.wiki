@@ -10,22 +10,22 @@ The following list enumerates all the features the SONATA's Catalogue and the Re
 
 ## Packages
 
-* [[Package on-boarding|Package on-boarding feature]]
-* [[Package updating|Package updating feature]]
-* [[Package downloading|Package downloading feature]]
-* [[Package descriptor downloading|Package descriptor downloading feature]]
+* Package on-boarding|Package on-boarding feature
+* Package updating|Package updating feature
+* Package downloading|Package downloading feature
+* Package descriptor downloading|Package descriptor downloading feature
 
 ## Services
 
-* [[Service descriptor downloading|Service descriptor downloading feature]]
-* [[Service instantiation|Service instantiation feature]]
-* [[Service instance monitoring|Service instance monitoring feature]]
+* Service descriptor downloading|Service descriptor downloading feature
+* Service instantiation|Service instantiation feature
+* Service instance monitoring|Service instance monitoring feature
 
 ## Functions
 
-* [[Function descriptor downloading|Function descriptor downloading feature]]
-* [[Function instantiation|Function instantiation feature]]: this is new, and needed for Pilot #3 (SP-to-SP)
-* [[Function instance monitoring|Function instance monitoring feature]]
+* Function descriptor downloading|Function descriptor downloading feature
+* Function instantiation|Function instantiation feature 
+* Function instance monitoring|Function instance monitoring feature
 
 The Service Platform (SP) Catalogue includes the following features: 
 * **Storage**: The SP Catalogue are responsible for storing the PDs, NSDs, VNFDs, and son-packages (binary packages) in the database. The descriptors are required by other SONATA components for development, selection, and instantiation of network services.
