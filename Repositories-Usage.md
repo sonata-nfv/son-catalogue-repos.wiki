@@ -36,7 +36,7 @@ curl -X GET http://localhost:4011/records/nsr/9f18bc1b-b18d-483b-88da-a600e92558
 curl -X GET http://localhost:4011/records/vnfr/9f18bc1b-b18d-483b-88da-a600e9255016
 ```
 
-Method POST:
+### Method POST:
 
 To send a record instance
 
