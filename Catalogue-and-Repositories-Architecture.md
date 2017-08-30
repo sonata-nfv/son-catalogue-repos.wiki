@@ -5,6 +5,18 @@ Some highlights of SP Catalogue and Repositories component:
 * Dedicated MongoDB at Service Platform level, connected to shared APIs between Catalogues and Repositories, logically separated.
 * Catalogue and Repositories APIs directly interacts with the SP Gatekeeper
 
++--------------------------------------------------------------------+
+|                         son-catalogue-repos                        |
+|                                                                    |
+|                                                                    |
++--------------------------------------------------------------------+
+
+
+
+
+
+
+
 ### Catalogue Internal Architecture
 
 The SP Catalogue is composed by different APIs that provide access to collections of PD, NSD, VNFD, and son-package (binary package).
