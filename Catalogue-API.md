@@ -1,8 +1,6 @@
-API[edit]
+This section describes the RESTful API of the SP Catalogue:
 
-This sub-section the RESTful API of the SP Catalogues. This API is described in tab:spcat-rest-api. 
-
-SP Catalogues REST management API#tab:spcat-rest-api#p{5cm}p{1.5cm}p{5.5cm}p{2cm} 
+SP Catalogues REST management API
 
 
 Uri 
