@@ -10,13 +10,14 @@ or you can use docker-compose to bring it up:
 docker-compose up
 ```
 
-The Catalogue's API allows the use of CRUD operations to send, retrieve, update and delete descriptors and sonata files.
+The Catalogue's API allows the use of CRUD operations to send, retrieve, update and delete descriptors and SONATA files.
 The available descriptors include services (NSD), functions (VNFD) and packages (PD) descriptors.
-The Catalogue also support storage for SONATA packages (son-packages), the binary files that contain the descriptors.
-For testing the Catalogues, you can use 'curl' tool to send a request descriptors to the API. It is required to set the HTTP header 'Content-type' field to 'application/json' or 'application/x-yaml' according to your desired format.
+The Catalogue also support storage for SONATA thin files known as SONATA packages (son-packages), the binary files that contain the descriptors.
+For testing the Catalogue, you can use 'curl' tool to send a request descriptors to the API. It is required to set the HTTP header 'Content-type' field to 'application/json' or 'application/x-yaml' according to your desired format.
 
-The Catalogues' API now supports API versioning. New API v2 has been introduced in release v2.0 which implements some structure changes in the descriptors.
-The API v1 is deprecated and is no longer supported by the SONATA Service Platform. It is recommended to use v2 only in a MongoDB database.
+The Catalogue's API supports API versioning. New API v2 was introduced in release v2.0 which implements some structure changes in the descriptors and updates the data models.
+The API v1 is currently deprecated and is no longer supported by the SONATA Service Platform. It is recommended to use v2 only in a MongoDB database.
+A complete list of the API endpoints and methods can be found in the [Catalogue API](https://github.com/sonata-nfv/son-catalogue-repos/wiki/Catalogue-API) section.
 
 ### Method GET:
 
