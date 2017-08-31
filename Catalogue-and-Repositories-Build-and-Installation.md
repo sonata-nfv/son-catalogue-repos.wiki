@@ -1,4 +1,4 @@
-### Installation requirements:
+## Installation requirements:
 It is recommended to use Ubuntu 14.04.4 LTS (Trusty Tahr).
 
 This code has been run on Ruby 2.1.
@@ -20,7 +20,7 @@ Ruby gems used (for more details see Gemfile):
 * [Yard](https://github.com/lsegal/yard) - Documentation generator tool
 * [mongoid-grid_fs](https://github.com/mongoid/mongoid-grid_fs) - Implementation of the MongoDB GridFS specification
 
-### Installation
+## Installation
 
 After cloning the source code from the repository, you can run son-catalogue-repos with the next command:
 
@@ -39,11 +39,26 @@ If docker and docker-compose are not an option, once the gems are installed you 
 rake start
 ```
 
-### Configurations
+## Configurations
 There is a set of configurations that can optionally be edited to meet certain requirements. It is important to note that modifying default settings may change the component behavior.
+
+### Environment
 
 SONATA Catalogue and Repositories is set to work in `production` mode by default. However, it can be set to development mode if developers need to test and play with the code. This setting can be modified at `son-catalogue-repos/main.rb`, where:
 ```
 # Set environment
 ENV['RACK_ENV'] ||= 'production'
 ```
+
+### Component settings
+
+tbd
+
+### Authentication and authorization
+
+tbd
+
+### MongoDB settings
+
+tbd
+
