@@ -63,11 +63,11 @@ port: 4011
 
 ### Authentication and authorization
 
-tbd
+SONATA Catalogue and Repositories can be authenticated inside the Service Platform as two different micro-services. The component can be configured to register itself  
 
 ### MongoDB settings
 
-The MongoDB databse configuration settings can be found in `son-catalogue-repos/config/monogid.yml`. This YAML file contains three different environment configurations: development, production and test. More can be added. This sets the database name and address. If you want to change the database location, `hosts` must be set properly, i.e.:
+The MongoDB database configuration settings can be found in `son-catalogue-repos/config/monogid.yml`. This YAML file contains three different environment configurations: development, production and test. More can be added. This sets the database name and address. If you want to change the database location, `hosts` must be set properly, i.e.:
 ```
 production:
   sessions:
