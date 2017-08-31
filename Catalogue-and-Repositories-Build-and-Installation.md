@@ -44,7 +44,7 @@ There is a set of configurations that can optionally be edited to meet certain r
 
 ### Environment
 
-SONATA Catalogue and Repositories is set to work in `production` mode by default. However, it can be set to development mode if developers need to test and play with the code. This setting can be modified at `son-catalogue-repos/main.rb`, where:
+SONATA Catalogue and Repositories is set to work in `production` mode by default. However, it can be set to development mode if developers need to test and play with the code. This setting can be modified in `son-catalogue-repos/main.rb`, where:
 ```
 # Set environment
 ENV['RACK_ENV'] ||= 'production'
@@ -52,7 +52,14 @@ ENV['RACK_ENV'] ||= 'production'
 
 ### Component settings
 
-tbd
+The main configuration settings can be found `son-catalogue-repos/config/config.yml`. This file contains the component required informantion such the service name, environment, server port and address. It is set by default as:
+```
+---
+servicename: son-catalogue-repository
+environment: production
+address: 0.0.0.0
+port: 4011
+```
 
 ### Authentication and authorization
 
@@ -60,5 +67,13 @@ tbd
 
 ### MongoDB settings
 
-tbd
+The MongoDB databse configuration settings can be found in `son-catalogue-repos/config/monogid.yml`. This YAML file contains three different environment configurations: development, production and test. More can be added. This sets the database name and address. If you want to change the database location, `hosts` must be set properly, i.e.:
+```
+production:
+  sessions:
+    default:
+      database: son-catalogue-repository
+      hosts:
+      - localhost:27017
+```
 
