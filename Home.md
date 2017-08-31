@@ -19,4 +19,4 @@ The documentation for Catalogue part of the component contains the instructions 
 
 ### Repositories
 The documentation for Repositories part of the component contains the instructions of usage for the Repositories APIs:
-1. [Usage]()
+1. [Usage](https://github.com/sonata-nfv/son-catalogue-repos/wiki/Repositories-Usage)
