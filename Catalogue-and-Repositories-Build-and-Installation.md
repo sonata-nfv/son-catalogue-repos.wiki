@@ -40,5 +40,10 @@ rake start
 ```
 
 ### Configurations
+There is a set of configurations that can optionally be edited to meet certain requirements. It is important to note that modifying default settings may change the component behavior.
 
-TBD
+SONATA Catalogue and Repositories is set to work in `production` mode by default. However, it can be set to development mode if developers need to test and play with the code. This setting can be modified at `son-catalogue-repos/main.rb`, where:
+```
+# Set environment
+ENV['RACK_ENV'] ||= 'production'
+```
