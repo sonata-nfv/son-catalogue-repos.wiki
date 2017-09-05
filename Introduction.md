@@ -19,23 +19,22 @@ The Service Platform (SP) Catalogue includes the following features:
 
 Supported features highlights per data type are listed next:
 ### Packages (PD and son-packages)
-
 * Package on-boarding
 * Package updating
 * Package downloading
 * Package descriptor downloading
 
 ### Services (NSD)
-
+* Service on-boarding
 * Service descriptor downloading
+* Service updating
 * Service instantiation
-* Service instance monitoring
 
 ### Functions (VNFD)
-
+* Function on-boarding
 * Function descriptor downloading
+* Function updating
 * Function instantiation
-* Function instance monitoring
 
 
 ## Repositories
