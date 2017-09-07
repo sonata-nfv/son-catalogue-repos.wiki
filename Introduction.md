@@ -14,7 +14,7 @@ The Service Platform (SP) Catalogue includes the following features:
 * **Storage**: The SP Catalogue is responsible for storing the PDs, NSDs, VNFDs, and son-packages (binary packages) in the database. The descriptors are required by other SONATA components for development, selection, and instantiation of network services.
 * **Retrieval**: The SP Catalogue enables the retrieval of stored PDs, NSDs, VNFDs, and son-packages via a REST API. It allows both a single or bulk retrieval of descriptors.
 * **Update**: The SP Catalogue allows updating PDs, NSDs, VNFDs, and son-packages via the REST API. 
-* **Status**: The SP Catalogue allows checking or setting the status of a PD, NSD, VNFD, and son-packages via the REST API. The status reflects either the descriptor is active or inactive for service instantiation. 
+* **Status**: The SP Catalogue allows checking or setting the status of a PD, NSD, VNFD, and son-packages via the REST API. The status reflects if the descriptor is either active or inactive for service instantiation. 
 * **Delete**: The REST API of SP Catalogue allows deleting packages using dependencies algorithm to detect packages and descriptors that might present dependencies to other packages. It is not possible to delete particular PD, NSD, VNFD, and through the SP Gatekeeper API, however the Catalogue includes ways to delete single descriptors as maintenance methods.
 
 Supported features highlights per data type are listed next:
@@ -45,8 +45,8 @@ Repositories contain the Network Service (NS) Instance Repository and Virtual Ne
 In the SONATA Service Platform the Network Service Instances Repository stores data from the Network Services Instances which are running in the Platform. The Network Service Record will be stored with a unique universal identifier UUID, together with all the fields resulting from the instantiation process. 
 
 The features of this Network Service Repository are the following: 
-* **Create an NS Record**: The NS Instance Repository is responsible for storing Network Service Records, after a request from the SLM, to be retrive later.
-* **Retrive an NS Record**: The stored NSR is retrieved from the NS Instance Repository.
+* **Create an NS Record**: The NS Instance Repository is responsible for storing Network Service Records, after a request from the SLM, to be retrieved later.
+* **Retrieve an NS Record**: The stored NSR is retrieved from the NS Instance Repository.
 * **Update an NS Record**: The Service Lifecycle Management can update the Network Service Record stored in the NS Instance Repository.
 * **Delete an NS Record**: The Service Lifecycle Management can delete the Network Service Record stored in the NS Instance Repository.
 
