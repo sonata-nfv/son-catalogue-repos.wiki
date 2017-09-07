@@ -63,7 +63,7 @@ port: 4011
 
 ### Authentication and authorization
 
-SONATA Catalogue and Repositories can be authenticated inside the Service Platform as two different micro-services. The component can is able to register itself to the SP Gatekeeper's User Management in order to create a Service account for the Catalogue API and another Service account for the Repositories API. Then, the component itself tries to authenticate to the SP Gatekeeper in order to obtain the access token that will grant authorization inside the Service Platform.
+SONATA Catalogue and Repositories can be authenticated inside the Service Platform as two different micro-services. The component is able to register itself to the SP Gatekeeper's User Management in order to create a Service account for the Catalogue API and another Service account for the Repositories API. Then, the component itself tries to authenticate to the SP Gatekeeper in order to obtain the access token that will grant authorization inside the Service Platform.
 
 In order to configure the Gatekeeper's User Management settings and the own module credentials, the configuration file found in `son-catalogue-repos/config/adapter.yml` must be set properly:
 ```
@@ -85,7 +85,7 @@ repos_client: son-repositories (sample)
 repos_secret: 1234 (sample)
 ```
 
-In order to register and create a Service Account in the Gatekeeper's User Management, the next two files `son-catalogue-repos/config/catalogue_registration.json` and `son-catalogue-repos/config/repos_registration.json`, can be set according to your requirements. They contain the registration form for both Catalogue and Repositories APIs. it is important to set 
+In order to register and create a Service Account in the Gatekeeper's User Management, the next two files `son-catalogue-repos/config/catalogue_registration.json` and `son-catalogue-repos/config/repos_registration.json`, can be set according to your requirements. They contain the registration form for both Catalogue and Repositories APIs. It is important to set 
 `clientId` and `secret` as `catalogue_client/repos_client` and `catalogue_secret/repos_secret` were set in the `son-catalogue-repos/config/adapter.yml` file:
 ```
 {
