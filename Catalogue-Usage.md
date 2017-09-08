@@ -13,7 +13,7 @@ docker-compose up
 The Catalogue's API allows the use of CRUD operations to send, retrieve, update and delete descriptors and SONATA files.
 The available descriptors include services (NSD), functions (VNFD) and packages (PD) descriptors.
 The Catalogue also support storage for SONATA thin files known as SONATA packages (son-packages), the binary files that contain the descriptors.
-For testing the Catalogue, you can use the 'curl' tool to send requests to the API. It is required to set the HTTP header 'Content-type' field to 'application/json' or 'application/x-yaml' according to your desired format.
+For testing the Catalogue, you can use the 'curl' tool to send requests to the API. It is required to set the HTTP header 'Content-type' field to '`application/json`' or '`application/x-yaml`' according to your desired format.
 
 The Catalogue's API supports API versioning. New API v2 was introduced in release v2.0 which implements some structure changes in the descriptors and updates the data models.
 The API v1 is currently deprecated and is no longer supported by the SONATA Service Platform. It is recommended to use v2 only in a MongoDB database.
@@ -24,25 +24,25 @@ A complete list of the API endpoints and methods can be found in the [Catalogue 
 To receive all descriptors you can use
 
 ```sh
-curl http://localhost:4011/catalogues/api/v2/network-services
+curl -H "Content-Type: application/json" http://localhost:4011/catalogues/api/v2/network-services
 ```
 ```sh
-curl http://localhost:4011/catalogues/api/v2/vnfs
+curl -H "Content-Type: application/json" http://localhost:4011/catalogues/api/v2/vnfs
 ```
 ```sh
-curl http://localhost:4011/catalogues/api/v2/packages
+curl -H "Content-Type: application/json" http://localhost:4011/catalogues/api/v2/packages
 ```
 
 To receive a descriptor by its ID:
 
 ```sh
-curl http://localhost:4011/catalogues/api/v2/network-services/9f18bc1b-b18d-483b-88da-a600e9255016
+curl -H "Content-Type: application/json" http://localhost:4011/catalogues/api/v2/network-services/9f18bc1b-b18d-483b-88da-a600e9255016
 ```
 ```sh
-curl http://localhost:4011/catalogues/api/v2/vnfs/9f18bc1b-b18d-483b-88da-a600e9255017
+curl -H "Content-Type: application/json" http://localhost:4011/catalogues/api/v2/vnfs/9f18bc1b-b18d-483b-88da-a600e9255017
 ```
 ```sh
-curl http://localhost:4011/catalogues/api/v2/packages/9f18bc1b-b18d-483b-88da-a600e9255018
+curl -H "Content-Type: application/json" http://localhost:4011/catalogues/api/v2/packages/9f18bc1b-b18d-483b-88da-a600e9255018
 ```
 
 ### Method POST:
