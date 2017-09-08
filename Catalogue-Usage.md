@@ -91,16 +91,16 @@ The API for SONATA packages (son-package) files works very similar to the API fo
 
 ### Method GET:
 
-To receive a list of stored packages
+To receive a list of stored packages the next commands are available. These examples use `application/json` and `application/zip` content type:
 
 ```sh
-curl http://localhost:4011/catalogues/api/v2/son-packages
+curl -H "Content-Type: application/json" http://localhost:4011/catalogues/api/v2/son-packages
 ```
 
 To receive a package file
 
 ```sh
-curl http://localhost:4011/catalogues/api/v2/son-packages/9f18bc1b-b18d-483b-88da-a600e9255000
+curl -H "Content-Type: application/zip" http://localhost:4011/catalogues/api/v2/son-packages/9f18bc1b-b18d-483b-88da-a600e9255000
 ```
 
 ### Method POST:
@@ -113,6 +113,13 @@ HTTP header 'Content-Disposition' must be set to 'attachment; filename=```name_o
 
 ```sh
 curl -X POST -H "Content-Type: application/zip" -H "Content-Disposition: attachment; filename=sonata_example.son" -F "@sonata-demo.son" "http://0.0.0.0:4011/catalogues/api/v2/son-packages"
+```
+
+### Method PUT:
+This method is different to other PUT methods as it do not update the son-package binary data. Instead, this method allows to update the son-package attributes or meta-data. A example of usage:
+
+```sh
+curl -X POST -H "Content-Type: application/json" "http://localhost:4011/catalogues/api/v2/son-packages/9f18bc1b-b18d-483b-88da-a600e9255000?vendor=&name=&version="
 ```
 
 ### Method DELETE:
