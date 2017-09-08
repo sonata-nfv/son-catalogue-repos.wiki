@@ -21,7 +21,7 @@ A complete list of the API endpoints and methods can be found in the [Catalogue 
 
 ### Method GET:
 
-To receive all descriptors you can use
+To receive all descriptors you can use the next commands. These examples use `application/json` content type:
 
 ```sh
 curl -H "Content-Type: application/json" http://localhost:4011/catalogues/api/v2/network-services
@@ -47,7 +47,7 @@ curl -H "Content-Type: application/json" http://localhost:4011/catalogues/api/v2
 
 ### Method POST:
 
-To send a descriptor
+To send a descriptor to the Catalogue you can use the next commands. These examples use `application/x-yaml` content type:
 
 ```sh
 curl -X POST --data-binary @nsd_sample.yaml -H "Content-type:application/x-yaml" http://localhost:4011/catalogues/api/v2/network-services
@@ -61,7 +61,7 @@ curl -X POST --data-binary @pd_sample.yaml -H "Content-type:application/x-yaml" 
 
 ### Method PUT:
 
-To update a descriptor is similar to the POST method, but it is required that a older version of the descriptor is stored in the Catalogues
+To update a descriptor is similar to the POST method, but it is required that a older version of the descriptor is stored in the Catalogues. These examples use `application/x-yaml` content type:
 
 ```sh
 curl -X POST --data-binary @nsd_sample.yaml -H "Content-type:application/x-yaml" http://localhost:4011/catalogues/api/v2/network-services
